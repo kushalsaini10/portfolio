@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f4ff">
+  <title>K Star — Illustration Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="frame">
+  <header class="topbar">
+    <a class="logo" href="#home" aria-label="K Star home"><span class="logo-lines">K★</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <nav class="nav" id="mainNav">
+      <a class="active" href="#home">HOME</a>
+      <a href="#works">WORKS</a>
+      <a href="#profile">PROFILE</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+    <div class="socials">
+      <a href="https://twitter.com/" target="_blank" rel="noreferrer">Twitter ↗</a>
+      <a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a>
+    </div>
+    <div class="tiny-clock"><span></span><span></span><b id="clock">--:--</b></div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Portfolio introduction">
+      <div class="wire-grid" aria-hidden="true"></div>
+      <div class="cloud cloud-a" aria-hidden="true"><i></i><b></b><em></em></div>
+      <div class="cloud cloud-b" aria-hidden="true"><i></i><b></b><em></em></div>
+      <div class="cloud cloud-c" aria-hidden="true"><i></i><b></b><em></em></div>
+
+      <div class="hero-copy reveal">
+        <p class="micro">✳ CREATIVE DEVELOPER / AVAILABLE FOR WORK</p>
+        <h1>HELLO,<br><span>I'M K STAR</span></h1>
+        <p class="subtitle">Software Engineer <span>✦</span> Creative Coder</p>
+        <p class="intro">I design and build playful, thoughtful digital experiences — where clean code meets a little bit of anime magic.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#works">EXPLORE MY WORK <b>↗</b></a>
+          <a class="secondary-btn" href="#contact">GET IN TOUCH</a>
+        </div>
+      </div>
+
+      <div class="character-stage reveal">
+        <div class="character-glow"></div>
+        <img class="main-character" src="character-full.jpg" alt="Pink and blue anime character illustration">
+        <span class="orbit-label label-top">CODE / CREATE / REPEAT</span>
+        <span class="orbit-label label-bottom">PORTFOLIO — 2026</span>
+      </div>
+
+      <div class="image-window window-large draggable" data-window="large">
+        <div class="window-bar"><span>character-study.webp</span><button class="close-window" aria-label="Close image window">×</button></div>
+        <img src="character-closeup.jpg" alt="Anime character close-up">
+      </div>
+      <div class="image-window window-small draggable" data-window="small">
+        <div class="window-bar"><span>detail-view.webp</span><button class="close-window" aria-label="Close image window">×</button></div>
+        <img src="character-detail.jpg" alt="Character detail illustration">
+      </div>
+      <div class="hero-index"><span>01:09</span><span>ILLUSTRATION<br>PORTFOLIO</span><div class="barcode"></div></div>
+      <a class="scroll-cue" href="#profile">SCROLL TO EXPLORE ↓</a>
+    </section>
+
+    <section class="info-grid" id="profile">
+      <article class="info-card about-card reveal">
+        <div class="card-top"><span class="symbol">✳</span><h2>PROFILE / ABOUT ME</h2></div>
+        <p>I'm a software engineer who loves creating beautiful interfaces, solving tricky problems, and learning new technologies. My goal is to make the web feel useful, welcoming, and a little more magical.</p>
+        <div class="handwritten">“Stay curious. Keep creating.”</div>
+      </article>
+      <article class="info-card skills-card reveal">
+        <div class="card-top"><span class="symbol">⌘</span><h2>SKILLS / TOOLKIT</h2></div>
+        <p class="skill-heading">FRONTEND</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+        <p class="skill-heading">BACKEND & DATABASE</p><div class="tags"><span>Java</span><span>Spring Boot</span><span>MySQL</span><span>SQL</span></div>
+        <p class="skill-heading">TOOLS</p><div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span></div>
+      </article>
+      <article class="info-card works-card reveal" id="works">
+        <div class="card-top"><span class="symbol">✧</span><h2>SELECTED WORKS</h2><a href="#contact" class="view-all">LET'S COLLAB ↗</a></div>
+        <div class="project-grid" id="projectGrid">
+          <div class="project-card"><div class="project-thumb thumb-one">✿</div><h3>Petal Creative</h3><p>Creative community platform</p><a href="https://github.com/" target="_blank" rel="noreferrer">VIEW PROJECT ↗</a></div>
+          <div class="project-card"><div class="project-thumb thumb-two">⌘</div><h3>Dev Dashboard</h3><p>Productivity for developers</p><a href="https://github.com/" target="_blank" rel="noreferrer">VIEW PROJECT ↗</a></div>
+          <div class="project-card"><div class="project-thumb thumb-three">☁</div><h3>Cloud Notes</h3><p>Simple notes application</p><a href="https://github.com/" target="_blank" rel="noreferrer">VIEW PROJECT ↗</a></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="lower-grid">
+      <article class="info-card experience-card reveal">
+        <div class="card-top"><span class="symbol">▣</span><h2>EXPERIENCE</h2></div>
+        <p class="date">2024 — PRESENT</p><h3>Software Engineer / Developer</h3><p>Building responsive web experiences and learning full-stack development with Java and MySQL.</p>
+      </article>
+      <article class="info-card contact-card reveal" id="contact">
+        <div class="card-top"><span class="symbol">✉</span><h2>CONTACT / SAY HELLO</h2></div>
+        <p>Have a project, opportunity, or just want to say hi?</p>
+        <a href="mailto:hello@example.com">hello@example.com ↗</a>
+        <div class="social-links"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a><a href="https://linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram</a></div>
+      </article>
+      <article class="info-card message-card reveal">
+        <div class="card-top"><span class="symbol">↗</span><h2>DROP A MESSAGE</h2></div>
+        <form id="contactForm">
+          <input name="name" placeholder="Your name" maxlength="80" required>
+          <input name="email" type="email" placeholder="Email address" maxlength="150" required>
+          <textarea name="message" placeholder="Your message..." rows="3" maxlength="2000" required></textarea>
+          <button type="submit">SEND MESSAGE ↗</button>
+          <p id="formStatus" role="status"></p>
+        </form>
+      </article>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> K STAR — SOFTWARE ENGINEER</span><span>MADE WITH ♡ / HTML · CSS · JS · JAVA · MYSQL</span></footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
